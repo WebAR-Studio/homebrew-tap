@@ -1,7 +1,7 @@
 # Written by apps/desktop/scripts/homebrew.ts on every arclip.design release; edits here are overwritten.
 cask "arclip-design" do
-  version "0.1.1"
-  sha256 "f883364f528375fa3dcbf2c113b31491c57fae70b8008c6029b5571f5b515f55"
+  version "0.1.2"
+  sha256 "a1bc52b0f04e8e867de3502486e091598ec65cf5715cd8351dc2202fadd16296"
 
   url "https://cdn-aws.arclip.app/libs/desktop/#{version}/arclip-design-#{version}-mac.dmg"
   name "arclip.design"
