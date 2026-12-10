@@ -2,28 +2,28 @@
 class Arclip < Formula
   desc "Build AR scenes with the AI agent you already use"
   homepage "https://arclip.design/cli"
-  version "0.1.9"
+  version "0.1.10"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://cdn-aws.arclip.app/libs/cli/0.1.9/arclip-0.1.9-darwin-arm64.tar.gz"
-      sha256 "25b64c95ae7d469fa9fa7a69b21d789312749cadc6c8f2a27846cfd091f61bdb"
+      url "https://cdn-aws.arclip.app/libs/cli/0.1.10/arclip-0.1.10-darwin-arm64.tar.gz"
+      sha256 "b069f3b835bebd5f68b111ea0b996f8dc42eb6285372d05bfb766e585314815a"
     end
     on_intel do
-      url "https://cdn-aws.arclip.app/libs/cli/0.1.9/arclip-0.1.9-darwin-x64.tar.gz"
-      sha256 "c55c8c936310a5d9ff06455dc8a8937e02b86254b8f850008ae534d3203333cc"
+      url "https://cdn-aws.arclip.app/libs/cli/0.1.10/arclip-0.1.10-darwin-x64.tar.gz"
+      sha256 "56a9990d01613c523e82047f93626aa5f14c3113e8f9e2bb69ecc682b9d41de4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://cdn-aws.arclip.app/libs/cli/0.1.9/arclip-0.1.9-linux-arm64.tar.gz"
-      sha256 "713edd30f49703537d917e79635d068ec4f132d2127cbc84c40e6292b0d45d4b"
+      url "https://cdn-aws.arclip.app/libs/cli/0.1.10/arclip-0.1.10-linux-arm64.tar.gz"
+      sha256 "98aa7e076e74dbb0d13f63a42049322d3e4366c3b8470372ad18845553d317d2"
     end
     on_intel do
-      url "https://cdn-aws.arclip.app/libs/cli/0.1.9/arclip-0.1.9-linux-x64.tar.gz"
-      sha256 "94c76bf8897f7231304b7b9e7f6b6e0f82b903a8fa0b3ad9b4690e9373126026"
+      url "https://cdn-aws.arclip.app/libs/cli/0.1.10/arclip-0.1.10-linux-x64.tar.gz"
+      sha256 "976d961728c252896ad17e8088ab30e9bb59f1eefc72a6237e86f28226ec3a16"
     end
   end
 
